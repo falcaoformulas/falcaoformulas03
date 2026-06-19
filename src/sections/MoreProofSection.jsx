@@ -79,7 +79,7 @@ const MoreProofSection = () => {
                 className="w-full aspect-[9/16] object-cover bg-black"
                 controls={playing[index]}
               >
-                <source src={`/videos/${video}`} type="video/mp4" />
+                <source src={`/videos/${video}#t=0.1`} type="video/mp4" />
               </video>
 
               {!playing[index] && (

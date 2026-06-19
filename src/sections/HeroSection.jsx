@@ -173,7 +173,7 @@ const HeroSection = () => {
                 style={{ top: "6%", left: "2%" }}
               >
                 <video autoPlay muted loop playsInline className="w-full aspect-[9/16] object-cover">
-                  <source src="/videos/prova-7.mp4" type="video/mp4" />
+                  <source src="/videos/prova-7.mp4#t=0.1" type="video/mp4" />
                 </video>
               </motion.div>
 
@@ -184,7 +184,7 @@ const HeroSection = () => {
                 style={{ bottom: "8%", right: "2%" }}
               >
                 <video autoPlay muted loop playsInline className="w-full aspect-[9/16] object-cover">
-                  <source src="/videos/prova-2.mp4" type="video/mp4" />
+                  <source src="/videos/prova-2.mp4#t=0.1" type="video/mp4" />
                 </video>
               </motion.div>
 

@@ -49,7 +49,7 @@ const LastProofSection = () => {
 
               <video
                 ref={(el) => (videoRefs.current[index] = el)}
-                src={`/videos/${video}`}
+                src={`/videos/${video}#t=0.1`}
                 muted
                 loop
                 playsInline

@@ -170,7 +170,7 @@ const CelebrityProofSection = () => {
               >
                 {item.type === "video" ? (
                   <video
-                    src={item.src}
+                    src={`${item.src}#t=0.1`}
                     style={{
                       position: "absolute",
                       top: 0,
