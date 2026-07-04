@@ -119,7 +119,7 @@ const WhatYouWillLearnSection = () => {
 
             <div className="mt-14 text-center lg:text-left">
               <a
-                href="https://go.hotmart.com/V106381270U"
+                href="https://go.hotmart.com/X104702363V"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-3 text-white font-black text-lg md:text-xl px-8 py-5 rounded-2xl relative overflow-hidden group transition-all duration-300 hover:scale-[1.06] hover:shadow-[0_0_50px_rgba(236,72,153,0.55)]"

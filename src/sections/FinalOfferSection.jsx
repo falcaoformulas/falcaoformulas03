@@ -81,7 +81,7 @@ const FinalOfferSection = () => {
         </div>
 
         <a
-          href="https://go.hotmart.com/V106381270U"
+          href="https://go.hotmart.com/X104702363V"
           target="_blank"
           rel="noopener noreferrer"
           className="animated-final-button inline-flex items-center justify-center gap-2 text-white font-black text-lg md:text-xl px-8 py-5 rounded-2xl border-2 border-white/20 shadow-[0_22px_60px_rgba(255,90,0,0.45)] hover:scale-[1.04] transition-all duration-300 relative overflow-hidden group"

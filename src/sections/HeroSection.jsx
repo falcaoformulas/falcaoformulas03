@@ -131,7 +131,7 @@ const HeroSection = () => {
               className="flex flex-col sm:flex-row gap-4 items-center justify-center lg:justify-start"
             >
               <a
-                href="https://go.hotmart.com/V106381270U"
+                href="https://go.hotmart.com/X104702363V"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="animated-button inline-flex items-center justify-center gap-2 text-white font-black text-lg md:text-xl px-8 py-5 rounded-2xl shadow-[0_18px_50px_rgba(34,211,238,0.35)] hover:scale-[1.03] transition-transform duration-300 relative overflow-hidden group animate-[pulse_2.5s_ease-in-out_infinite]"
@@ -142,7 +142,7 @@ const HeroSection = () => {
               </a>
 
               <a
-                href="https://go.hotmart.com/V106381270U"
+                href="https://go.hotmart.com/X104702363V"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="animated-button-secondary inline-flex items-center justify-center gap-2 text-white font-black text-lg md:text-xl px-8 py-5 rounded-2xl shadow-[0_18px_50px_rgba(249,115,22,0.30)] hover:scale-[1.03] transition-transform duration-300 relative overflow-hidden group"

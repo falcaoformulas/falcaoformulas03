@@ -6,7 +6,7 @@ const produtos = [
   {
     img: "/images/01.webp",
     alt: "Aprenda a fazer Desinfetante de 5L - Videoaula completa",
-    href: "https://go.hotmart.com/B106340324M",
+    href: "https://go.hotmart.com/F106337824U",
     cta: "QUERO ESSA RECEITA",
     glow: "rgba(34,211,238,0.45)",
     badge: null,
@@ -14,7 +14,7 @@ const produtos = [
   {
     img: "/images/02.webp",
     alt: "Aprenda a fazer Aromatizante de Ambiente 500ml - Videoaula completa",
-    href: "https://go.hotmart.com/B106340345P",
+    href: "https://go.hotmart.com/O104701862L",
     cta: "QUERO ESSA RECEITA",
     glow: "rgba(217,70,239,0.45)",
     badge: null,
@@ -22,7 +22,7 @@ const produtos = [
   {
     img: "/images/03.png",
     alt: "Combo Completo - Receitas de Produtos de Limpeza",
-    href: "https://go.hotmart.com/V106381270U",
+    href: "https://go.hotmart.com/X104702363V",
     cta: "QUERO O COMBO COMPLETO",
     glow: "rgba(59,130,246,0.45)",
     badge: "⭐ MAIS VENDIDO",
@@ -30,7 +30,7 @@ const produtos = [
   {
     img: "/images/04.png",
     alt: "Combo 6 Receitas de Produtos de Limpeza",
-    href: "https://go.hotmart.com/C106381274L",
+    href: "https://go.hotmart.com/O106371245P",
     cta: "QUERO O COMBO 6",
     glow: "rgba(16,185,129,0.45)",
     badge: "🔥 MELHOR CUSTO",
